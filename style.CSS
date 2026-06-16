@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+     background-color: rgb(231, 249, 243);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.product-container{
+    background-color: rgb(231, 249, 243);
+     display: flex;
+    gap: 70px;
+    align-items: center;
+}
+.image img{
+    height: 400px;
+    width: 300px;
+    object-fit: none;
+    padding: 10px;
+    margin: 90px;
+    align-self: center;
+}
+.sales-info{
+ background: #f1f0f0;
+height: 400px;
+width: 300px;
+text-align: center;
+display: flex;
+flex-direction: column;
+justify-content: center;
+ align-items: center;
+ padding: 40px;
+ box-sizing: border-box;
+}
+.price{
+    font-size: 3rem;
+     font-weight: 700;
+     font-family: Arial, Helvetica, sans-serif;
+     margin-bottom: 40px;
+}
+.sample{
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-family: serif;
+    background-color: rgba(0, 0, 0, 0);
+    letter-spacing: 0.1em;
+    font-weight: 400;
+    cursor: pointer;
+}
+.text-description{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 25.6px;
+    box-sizing: border-box;
+    text-size-adjust: 100%;
+}
+.btn{
+    width: 400px;
+    height: 300px;
+    margin: 60px auto 0;
+
+    cursor: pointer;
+
+    font-size: 18px;
+    font-weight: 550;
+    font-family: sans-serif;
+
+    border: none;
+    background: rgb(241, 197, 14);
+}
+.btn:hover{
+    background: black;
+    color: white;
+}
